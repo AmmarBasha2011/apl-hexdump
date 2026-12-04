@@ -1,0 +1,20 @@
+{
+  "name": "hexdump",
+  "package": "hexdump",
+  "version": "1.0.0",
+  "title": "مكتبة hexdump — مكتبة hexdump للغة APL للغة APL",
+  "description": "مكتبة hexdump للغة APL. كلمات عربية للغة APL تلف حزمة hexdump.",
+  "entry": "hexdump_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hexdump"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hexdump"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hexdump"
+}
