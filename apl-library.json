@@ -3,7 +3,7 @@
  "package": "hexdump",
  "version": "1.0.0",
  "title": "مكتبة hexdump للغة APL",
- "description": "مكتبة hexdump للغة APL. كلمات عربية للغة APL تلف حزمة hexdump.",
+ "description": "تحويل البيانات الثنائية إلى سادس عشري واستعادتها بأسماء عربية: تقطيع الملفات وقراءتها.",
  "entry": "hexdump_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
