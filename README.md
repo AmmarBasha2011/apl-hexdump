@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة hexdump للغة APL
 
 مكتبة hexdump للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hexdump`.
